@@ -1,0 +1,32 @@
+CREATE DATABASE Portal;
+-- Create Student table
+CREATE TABLE Students (
+    Id VARCHAR(50) PRIMARY KEY,
+    password VARCHAR(50)
+);
+ 
+-- Insert data into Student table
+INSERT INTO Students (Id, password) VALUES ('101', 'aiub');
+INSERT INTO Students (Id, password) VALUES ('102', 'aiub');
+ 
+-- Create Teacher table
+CREATE TABLE Teachers (
+    Id VARCHAR(50) PRIMARY KEY,
+    password VARCHAR(50)
+);
+ 
+-- Insert data into Teacher table
+INSERT INTO Teachers (Id, password) VALUES ('201', 'aiub');
+INSERT INTO Teachers (Id, password) VALUES ('202', 'aiub');
+ 
+-- Create Admin table
+CREATE TABLE Admins (
+    Id VARCHAR(50) PRIMARY KEY,
+    password VARCHAR(50)
+);
+ 
+-- Insert data into Admin table
+INSERT INTO Admins (Id, password) VALUES ('301', 'aiub');
+INSERT INTO Admins (Id, password) VALUES ('302', 'aiub');
+
+SELECT *FROM Admins;

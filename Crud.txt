@@ -1,0 +1,61 @@
+CREATE TABLE Faculty (
+    FacultyID INT PRIMARY KEY,
+    Name VARCHAR(100) NOT NULL,
+    Gender VARCHAR(10) NOT NULL,
+    DateOfBirth DATE NOT NULL,
+    Email VARCHAR(100) NOT NULL,
+    Password VARCHAR(255) NOT NULL, -- Adjust the length as needed
+    PhoneNumber VARCHAR(15) NOT NULL,
+    Address VARCHAR(255) NOT NULL
+);
+
+
+CREATE TABLE StudentPanel (
+    StudentID INT PRIMARY KEY,
+    Name VARCHAR(100) NOT NULL,
+    Gender VARCHAR(10) NOT NULL,
+    DateOfBirth DATE NOT NULL,
+    Email VARCHAR(100) NOT NULL,
+    Password VARCHAR(255) NOT NULL, 
+    PhoneNumber VARCHAR(15) NOT NULL,
+    Address VARCHAR(255) NOT NULL
+);
+
+
+CREATE TABLE CoursePanel (
+    CourseCode NVARCHAR(50) PRIMARY KEY,
+    CourseName NVARCHAR(100) NOT NULL,
+    CourseCredit INT NOT NULL
+);
+
+CREATE TABLE Messages (
+    Notices TEXT NOT NULL
+);
+
+
+
+CREATE TABLE Files (
+    FileName NVARCHAR(255) NOT NULL,
+    ContentType NVARCHAR(100) NOT NULL,
+    FileData VARBINARY(MAX) NOT NULL,
+    UploadDate DATETIME NOT NULL
+);
+
+SELECt *FROM Files;
+
+CREATE TABLE Admins (
+    ID INT PRIMARY KEY,
+    Name VARCHAR(100) NOT NULL,
+    Designation VARCHAR(20) NOT NULL,
+    Email VARCHAR(100) NOT NULL,
+    Password VARCHAR(255) NOT NULL, 
+    PhoneNumber VARCHAR(15) NOT NULL,
+    Address VARCHAR(255) NOT NULL
+);
+
+DROP TABLE Admins;
+
+INSERT INTO Admins (ID, Name, Designation, Email, Password, PhoneNumber, Address)
+VALUES
+    (301, 'Pius Costa', 'Register', 'costa@gmail.com', 'aiub', '+1234567890', 'Banani'),
+    (302, 'Jafar Iqbal', 'Manager', 'jafar@gmail.com', 'aiub', '+9876543210', 'Uttara');
